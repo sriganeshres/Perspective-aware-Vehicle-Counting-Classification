@@ -1,0 +1,15 @@
+# Core (required)
+opencv-python>=4.8.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Deep learning classifier (optional — falls back to heuristic if absent)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# PDF report generation
+reportlab>=4.0.0
+
+# Extras
+matplotlib>=3.7.0   # for plotting metrics
+pandas>=2.0.0       # optional — for CSV analysis
